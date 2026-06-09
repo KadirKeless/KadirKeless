@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hello, I'm Kadir Keleş 👋
 
-<!--
-**KadirKeless/KadirKeless** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a 4th-year **Management Information Systems (MIS)** student at FMV Işık University. I am deeply interested in digitalizing corporate business processes and Software Development Line Cycle (SDLC) management.
 
-Here are some ideas to get you started:
+I have contributed to an internationally supported **TÜBİTAK R&D project** as a web developer/researcher. Currently, I play an active role in business analysis, data modeling, and full-stack software development for enterprise management systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Skills & Tools
+
+*   **Business Analysis & Process Management:** Business Analysis, Requirement Analysis, Process Optimization, Data Analysis, MS Office (Excel, PowerPoint)
+*   **Backend & Architecture:** C#, .NET Core, Entity Framework, REST API, MediatR, CQRS, MVC, Java (Spring Boot)
+*   **Frontend & Design:** HTML, CSS, JavaScript, React, Next.js, UI/UX Design
+*   **Database & DevOps:** SQL Server, Docker, Git
+*   **Geographic Information Systems:** QGIS (Spatial Analysis & Mapping)
+
+---
+
+### 📬 Connect with Me
+
+*   **LinkedIn:** [linkedin.com/in/kadirkeles34](https://www.linkedin.com/in/kadirkeles34)
+*   **Email:** kadirkeles3402@gmail.com
